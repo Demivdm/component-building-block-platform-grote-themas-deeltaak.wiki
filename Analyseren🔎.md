@@ -5,7 +5,7 @@ De analysefase is begonnen met het opschrijven van alle mogelijke components bin
 Navigatie menu (tags, zoekbalk en button)
 Werkvorm card
 Formulier (Login + Upload)
-Het is belangrijk dat de onderstaande onderwerpen in gedachte blijven tijdens het maken van het component. Dit zorgt ervoor dat het component robuust is.
+Het is belangrijk dat de onderstaande onderwerpen in gedachte blijven tijdens het maken van het component.
 
 * Accessibility
 * Progressive enhancement
