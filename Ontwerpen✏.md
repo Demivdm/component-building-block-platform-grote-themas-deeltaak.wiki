@@ -24,3 +24,5 @@ Daarna heb ik de beste onderdelen uit de verschillende versies geplukt en hierva
 ![image](https://github.com/Demivdm/component-building-block-platform-grote-themas-deeltaak/assets/112861166/8d9184a7-4897-4d8c-baf0-391c3a39bc0c)
 
 Tot slot ben ik aan de slag gegaan met mijn breakdown. Ik heb een legenda gemaakt met de verschillende kleuren voor onder andere de verschillende talen. Verder heb ik kleuren toegevoegd voor accesibility, progressive enhancement en performance. Hierbij heb ik nagedacht hoe dit op mijn component wordt toegepast.
+
+![image](https://github.com/Demivdm/component-building-block-platform-grote-themas-deeltaak/assets/112861166/6abea219-bb00-49c9-bc5f-8730b55e970d)
