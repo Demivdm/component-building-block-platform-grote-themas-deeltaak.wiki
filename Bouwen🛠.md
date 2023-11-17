@@ -29,8 +29,8 @@ Voor toegankelijkheid ben ik begonnen met het semantisch maken van de html. Verd
 ```css
 
 .mobile-menu-dropdown *:focus {
-    /* Styles for the button inside the container when it has focus */
-    outline: 2px solid aqua; /* Add your desired focus styles */
+  
+    outline: 2px solid aqua; 
     background-color: aqua;
     color: black;
   }
