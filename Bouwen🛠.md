@@ -24,6 +24,18 @@ Het volledig opgeklapte menu
 
 ## Toegankelijk
 
+Voor toegankelijkheid ben ik begonnen met het semantisch maken van de html. Verder heb ik een focus state toegevoegd aan de menu items.
+
+```css
+
+.mobile-menu-dropdown *:focus {
+    /* Styles for the button inside the container when it has focus */
+    outline: 2px solid aqua; /* Add your desired focus styles */
+    background-color: aqua;
+    color: black;
+  }
+```
+
 ## Performance
 
 
