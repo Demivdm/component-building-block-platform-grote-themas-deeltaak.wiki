@@ -22,6 +22,21 @@ Het volledig opgeklapte menu
 
 ## Responsive
 
+Om het component optimaal repsonsive te maken ben ik begonnen het maken van een mobiel menu. Vanaf daar heb ik het scherm groter gemaakt en de breakpoints opgezocht. Daarna heb ik media queries gemaakt.
+
+```css
+ @media (min-width: 700px) {
+    .mobile-menu-dropdown {
+      display: flex;
+      flex-direction: column;
+    }
+    .nav-bar > button {
+      display: none;
+    }
+  }
+
+```
+
 ## Toegankelijk
 
 Voor toegankelijkheid ben ik begonnen met het semantisch maken van de html. Verder heb ik een focus state toegevoegd aan de menu items.
