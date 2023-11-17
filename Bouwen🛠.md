@@ -1,5 +1,9 @@
 # Bouwen
 
+Met bouwen ben ik begonnen met progressive enhancement door te beginnen met platte html en de functies.
+
+## Progressive enhancement
+
 Ik ben begonnen met de header en footer van het andere project erin te zetten. Vervolgens heb ik alle benodigde html toegevoegd en dat zag er ongeveer zo uit.
 
 ![pgt-first-layer](https://github.com/Demivdm/component-building-block-platform-grote-themas-deeltaak/assets/112861166/cbb19063-8525-4118-bb25-eaf9dd808987)
@@ -15,5 +19,11 @@ Het menu na het open klikken op mobiel
 Het volledig opgeklapte menu
 
 ![image](https://github.com/Demivdm/component-building-block-platform-grote-themas-deeltaak/assets/112861166/3eedf76b-1b2f-4c23-81af-1e7895ed099d)
+
+## Responsive
+
+## Toegankelijk
+
+## Performance
 
 
