@@ -53,4 +53,13 @@ Voor toegankelijkheid ben ik begonnen met het semantisch maken van de html. Verd
 
 ## Performance
 
+### onMount
+
+Tijdens de code review op vrijdag 17 november kreeg ik de vraag waarom ik geen onmount gebruik, in vorige projecten heb ik dit wel gebruikt maar in dit project niet. Ik vroeg me af of Onmount effect zou hebben op de performance van het component. Ik heb aan chatgpt gevraagd wat onMount precies kan doen voor het component. 
+
+onMount heeft het meeste effect wanneer je aanpassingen aan de DOM doet, asynchrone functies hebt, of wanneer je data ophaalt. Omdat ik door het menu te openen en te sluiten, classes toggle doe ik aanpassingen aan de DOM. Maar sinds het menu update(opent en sluit) op basis van klik, en niet perse wanneer het component wordt gemount, heb ik ervoor gekozen om in dit geval geen onMount te gebruiken.
+
+Hieronder nog een quote van Chatgpt die uitlegt waarom ik de onMount functie niet perse nodig heb.
+> "Using the onMount lifecycle function itself may not directly impact the performance of opening and closing a menu, as onMount is primarily designed for actions that need to occur once when a component is first mounted. It's not specifically designed for handling ongoing dynamic changes or updates to the DOM based on user interactions or other events."
+
 
